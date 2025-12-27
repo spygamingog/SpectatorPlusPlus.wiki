@@ -339,4 +339,4 @@ world-sets:
 4. **Regular Updates**: Review config when adding/removing worlds
 5. **Backup Config**: Always backup before making changes
 
-For additional configuration options, see the main [Configuration Guide](Configuration.md).
+For additional configuration options, see the main [Configuration Guide](Configuration).
