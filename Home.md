@@ -26,4 +26,4 @@ Welcome to the Spectator++ Wiki! This is your complete guide to using and config
 
 ---
 
-*Last updated: December 2024*
+*Last updated: 28 December 2025*
